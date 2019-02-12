@@ -12,7 +12,7 @@
 * /dynamic/dataFileUploadQuery/selectJobListSituation  
 * /dynamic/dataFileUploadQuery/selectJobListByDay  
 
- ### `异常数据分析接口` 
+ ### [异常数据分析接口](https://github.com/Initail/dynamic/wiki/%E5%BC%82%E5%B8%B8%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E6%8E%A5%E5%8F%A3)
 * /dynamic/abnormalDataAnalysis/list
 
 ### `报送数据汇总接口`
