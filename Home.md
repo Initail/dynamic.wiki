@@ -1,6 +1,18 @@
 # 动态监测子系统后端接口文档
     所有接口请求方式都为post请求
     传输方式为JSON数据格式
+### 通用传输对象
+    所有参数都会作为一个通用对象返回,格式为:
+    {
+     msg:"简略信息",
+     status:"状态码",
+     data:[数据]
+    }
+    状态码表示涵义如下
+    成功      SUCCESS(0,"SUCCESS") 
+    失败      ERROR(1,"ERROR") 
+    需要登录  NEED_LOGIN(10, "NEED_LOGIN")
+    参数错误  ILLEGAL_ARGUMENT(2, "ILLEGAL_ARGUMENT") 
 ### 接口简略信息如下
 
 ### [任务报送接口](https://github.com/Initail/dynamic/wiki/%E4%BB%BB%E5%8A%A1%E6%8A%A5%E9%80%81%E6%8E%A5%E5%8F%A3) 
