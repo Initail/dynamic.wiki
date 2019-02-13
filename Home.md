@@ -22,22 +22,22 @@
 * /dynamic/dataStatistics/exportExcelByTime
 * /dynamic/dataStatistics/listOrExport
 * /dynamic/dataStatistics/listOrExport2
-### `报送服务操作接口`
+### [报送服务操作接口](https://github.com/Initail/dynamic/wiki/报送服务操作接口)
 * /dynamic/serverMonitor/list
 * /dynamic/serverMonitor/setServerStatus
 * /dynamic/serverLog/list
 
-### `收费站字典查询接口`
+### [收费站字典查询接口](https://github.com/Initail/dynamic/wiki/收费站字典查询接口)
 * /dynamic/dictStationS/getManagerList
 * /dynamic/dictStationS/getRoadListByManagerId
 * /dynamic/dictStationS/getStationListByRoadId
 
-### `数据详情查询接口`
+### [数据详情查询接口](https://github.com/Initail/dynamic/wiki/数据详情查询接口)
 * /dynamic/errorReportData/list
 * /dynamic/errorReportData/exportExcel
 * /dynamic/ReportData/list
 * /dynamic/ReportData/exportExcel
 
-### `旬报接口`
+### [旬报接口](https://github.com/Initail/dynamic/wiki/旬报接口)
 * /dynamic/dataReport/list
 * /dynamic/dataReport/export
